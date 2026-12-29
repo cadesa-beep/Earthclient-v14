@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "earthclient",
+  "version": "${version}",
+  "name": "Earth Client",
+  "description": "HUD, combat and performance client.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.earthclient.EarthClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "earthclient.mixins.json"
+  ]
+}
